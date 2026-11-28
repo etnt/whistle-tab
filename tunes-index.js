@@ -745,7 +745,19 @@ K: Dmix
 FDAD FAAB|cABG EFGE|FDAD FAAB|cAGE ED DE|
 FDAD FAAB|cABG EFGE|FDAD FAAB|cAGE ED D2||
 FDFA d2 ed|cABG EFGE|FDFA d2 ed|cAGE EDD2|
-FDFA d2 ed|cABG EFGE|FDFA d2 ed|cAGE EDD2||`
+FDFA d2 ed|cABG EFGE|FDFA d2 ed|cAGE EDD2||`,
+
+    "Fraher's Jig": `X:1
+T:Fraher's
+R:jig
+M:6/8
+L:1/8
+S:https://thesession.org/tunes/992#setting14197
+K:Dmix
+|:"D"~A3 AGA|"D"~D3 "C"FED|"D"~A3 AGA|"D"~D3 "C"FED|
+"D"~A3 AGA|"D"~D3 "C"EFG|"D"~A3 AGA|1 "D"~D3 "C"FED:|2 "D"~D3 D3||
+|:"D"~A3 d2A|"D"d2A AGF|"G"GAB "C"c2A|"G"B2G GFG|
+"D"Add ded|"C"cAA AGF|"D"~A3 "C"AGA|"D"~D3 D3:|`
 
 
 
