@@ -757,8 +757,22 @@ K:Dmix
 |:"D"~A3 AGA|"D"~D3 "C"FED|"D"~A3 AGA|"D"~D3 "C"FED|
 "D"~A3 AGA|"D"~D3 "C"EFG|"D"~A3 AGA|1 "D"~D3 "C"FED:|2 "D"~D3 D3||
 |:"D"~A3 d2A|"D"d2A AGF|"G"GAB "C"c2A|"G"B2G GFG|
-"D"Add ded|"C"cAA AGF|"D"~A3 "C"AGA|"D"~D3 D3:|`
+"D"Add ded|"C"cAA AGF|"D"~A3 "C"AGA|"D"~D3 D3:|`,
 
-
+    "The Humours Of Ballyloughlin": `X:1
+T:The Humours Of Ballyloughlin
+R:jig
+M:6/8
+L:1/8
+S:https://thesession.org/tunes/210#setting210
+K:Dmix
+|:"D"ABA AGE|"G"GED "D"D2 B|"C"cBc "G"ded|"C"cAG "D"FED|
+"D"ABA AGE|"G"~G3 "C"cGE|"D"DED DFA|1 "D"DED D2 A:|2 "D"DED D2 B||
+|:"C"~c3 cBc|"C"cAG AB^c|"D"~d3 ded|"D"dAF DFA|
+"C"cBc "G"dcB|"C"cAG FGE|"D"DED DFA|1 "D"DED D2 B:|2 "D"DED D2 e||
+|:"D"fdd "G"gdd|"D"fdd "G"gdd|"A"^cde "G"ged|"A"^cde ~g3|
+"D"fdd "G"gdd|"D"fdd "G"ged|"A"^cde "G"gag|1 "A"ed^c "D"d2 e:|2 "A"ed^c "D"d^cB||
+|:"D"AFD ABG|"D"~F3 "G"GED|"C"~E3 EFG|"C"~E3 EFG|
+"D"ABA dAG|"D"~F3 "C"GEA|"D"DED DFA|1 "D"DED D2 A:|2 "D"DED D3||`
 
 };
